@@ -1,0 +1,95 @@
+.todo-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 20px 20px;
+  background: linear-gradient(135deg, #4d15e7 0%, #764ba2 50%, #07102e 100%);
+}
+
+.todo-wrapper {
+  width: 100%;
+  max-width: 600px;
+}
+
+/* Header Section */
+.header-section {
+  text-align: center;
+  margin-bottom: 40px;
+  color: white;
+}
+
+.header-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin: 0;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Todo Card */
+.todo-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+/* Input Section */
+.input-section {
+  padding: 30px;
+  border-bottom: 1px solid #f0f0f0;
+  background: #fafafa;
+}
+
+/* Items Section */
+.items-section {
+  padding: 25px 30px;
+  min-height: 150px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.items-section::-webkit-scrollbar {
+  width: 5px;
+}
+
+.items-section::-webkit-scrollbar-thumb {
+  background: #ddd;
+  border-radius: 10px;
+}
+
+.items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Empty State */
+.empty-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
+  color: #999;
+}
+
+.empty-text {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .todo-container {
+    padding: 20px 15px 15px;
+  }
+
+  .header-title {
+    font-size: 2rem;
+  }
+
+  .items-section {
+    max-height: 400px;
+  }
+}
+
